@@ -29,6 +29,3 @@ def web_search(query: str) -> List[Dict]:
         return response["results"]
     except Exception as e:
         raise Exception(f"Error searching the web: {e}")
-
-if __name__ == "__main__":
-    mcp.run(transport="streamable-http")
